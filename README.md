@@ -1,7 +1,8 @@
 # ✊ Haki AI — Kenya Human Rights & Disability
 Constitutional rights, disability services, and free legal aid — in Swahili.
-> **🆘 Emergency: KNCHR 020 271 2722 | IPOA 0800 720 471**
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://hakiAI.streamlit.app)
+> **🆘 Emergency: 999 or 112. Complaints about police: IPOA 1559**
+
+*Not deployed yet. Run it yourself: `pip install -r requirements.txt && streamlit run app.py`*
 ## Features  
 - 📖 Constitutional rights education (Chapter 4)
 - ♿ Disability rights and NCPWD services
